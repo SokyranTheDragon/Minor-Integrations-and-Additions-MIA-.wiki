@@ -1,0 +1,8 @@
+This mod includes several minor integrations that might not be worth writing a separate pages for each one of them, so they are listed here.
+
+* Mo' Creatures - using silver weapons from other mods will be at least as effective as Mo' Creatures silver sword. This change was made as it seems to multiply base damage for the material, even though swords have higher damage than base, which resulted in lower than expected damage.
+* Hatchery - you can put chickens into the pens using items different than the animal nets - currently supported ones are lassos from ExtraUtilities.
+* Recycling recipes - recipes for recycling tools, weapons, and armor were added to several modded items. This is similar to vanilla functionality, where you can smelt iron and golden items into nuggets.
+* Ore Dictionary - items from several mods had Ore Dictionary entries added for those that previously didn't have any, making it so they're compatible with recipes that use Ore Dictionary instead of directly looking up the items themselves.
+* Ore Dictionary recipes - several new recipes using ore dictionary have been added, making them possible to craft using items and blocks from other mods besides the one they come from.
+* Cooked meat drop from burning mobs - animals and other creatures from several mods, like Mo' Creatures, only dropped uncooked meat when killed while they were on fire. This mod changes this so they'll be closer to vanilla animals in this aspect.
