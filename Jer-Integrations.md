@@ -8,5 +8,5 @@ Below are some example screenshots.
 ![](https://user-images.githubusercontent.com/36712560/73360210-ba8a9180-42a2-11ea-8f27-5086e9203281.png)
 
 ### Plant drops
-![image](https://user-images.githubusercontent.com/36712560/73360235-caa27100-42a2-11ea-8546-0e166db9e7c4.png)
-![image](https://user-images.githubusercontent.com/36712560/73360247-d1c97f00-42a2-11ea-8814-ce321ffa5a2c.png)
+![](https://user-images.githubusercontent.com/36712560/73360235-caa27100-42a2-11ea-8546-0e166db9e7c4.png)
+![](https://user-images.githubusercontent.com/36712560/73360247-d1c97f00-42a2-11ea-8814-ce321ffa5a2c.png)
