@@ -4,7 +4,7 @@ Mods that add items or blocks which give a random reward for the player now incl
 
 (Dungeon Tactics also requires Just Enough Resources to show the bag loot)
 
-![](https://media.forgecdn.net/attachments/276/609/alchemical-cauldron.png)
+![](https://user-images.githubusercontent.com/36712560/73358671-734ed180-429f-11ea-9a84-96179bc271f5.png)
 
 ***
 
@@ -12,7 +12,7 @@ Mods that add items or blocks which give a random reward for the player now incl
 
 Alchemical Cauldron previously required you to read through the Dungeonpedia books to learn what you can do with them. Not anymore!
 
-![](https://media.forgecdn.net/attachments/276/615/jer-plant-3.png)
+![](https://user-images.githubusercontent.com/36712560/73358642-616d2e80-429f-11ea-81f8-bcb790ae8413.PNG)
 
 ***
 
