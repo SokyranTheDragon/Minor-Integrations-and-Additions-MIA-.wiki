@@ -5,4 +5,5 @@
 2. Specific integrations
  * [[JEI|Jei-Integrations]]
  * [[JER|Jer-Integrations]]
+ * [[The One Probe|The-One-Probe-Integrations]]
  * [[Minor integrations|Minor-Integrations]]
