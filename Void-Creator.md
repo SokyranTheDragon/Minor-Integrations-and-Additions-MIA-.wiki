@@ -9,3 +9,4 @@ It's using the same model as Void Siphon, although it doesn't have the same fanc
 ![](https://user-images.githubusercontent.com/36712560/73497315-cf5a4880-43ba-11ea-8e46-f8f6c9aad685.png)
 
 ![](https://user-images.githubusercontent.com/36712560/73497318-d08b7580-43ba-11ea-81d1-d05d85296874.png)
+Side-by-side comparison of Void Siphon and Void Creator
