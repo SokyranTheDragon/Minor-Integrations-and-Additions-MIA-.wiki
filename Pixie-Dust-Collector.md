@@ -1,3 +1,3 @@
 Pixie Dust Collector, an addition to your Ice and Fire collection, helping you with automation of Pixie Dust collection. You cannot automate extraction out of place Pixie Jars in the world, which this collector helps you overcome, as well as it lets you store up to 9 Pixies in a single block, and use other items capable of capturing Pixies, like Morbs (Thermal Expansion), Lassos (Extra Utilities), and Animal nets (Hatchery).
 
-![](https://user-images.githubusercontent.com/36712560/73496291-87d2bd00-43b8-11ea-9ef6-47388c476ae1.png)
+![](https://user-images.githubusercontent.com/36712560/73496704-7ccc5c80-43b9-11ea-8307-a8d92657de5b.png)
